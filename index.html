@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pick your favorite!!!</title>
+
+  <!-- Cute fonts (optional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg">
+    <header class="topbar">
+      <div class="title-wrap">
+        <h1 class="title">Pick your favorite!!!</h1>
+        <p class="subtitle" id="subtitle">Pick your 4 favorite cards from the 9 shown</p>
+      </div>
+
+      <div class="right-info">
+        <div class="step-pills" role="tablist" aria-label="Steps">
+          <button class="pill is-active" id="pill-1" type="button">Step 1: pick <b>4</b> / 9</button>
+          <button class="pill" id="pill-2" type="button" disabled>Step 2: pick <b>2</b> / 4</button>
+          <button class="pill" id="pill-3" type="button" disabled>Step 3: pick <b>1</b> / 2</button>
+        </div>
+
+        <div class="counter">
+          <span class="counter-label" id="counterLabel">Selected:</span>
+          <span class="counter-num" id="counterNum">0 / 4</span>
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="btnReset" type="button">Reset</button>
+          <button class="btn btn-ghost" id="btnBack" type="button" disabled>Back</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="board" id="board" aria-label="Product grid">
+        <!-- cards injected by JS -->
+      </section>
+
+      <section class="result hidden" id="result">
+        <div class="result-card">
+          <div class="result-badge">🏆 Winner</div>
+          <div class="result-media" id="resultMedia"></div>
+          <div class="result-info">
+            <h2 id="resultTitle">Product</h2>
+            <div class="tag-row" id="resultTags"></div>
+            <p class="result-tip">You picked the one your eyes kept returning to. That’s the point.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span class="hint">Tip: click a card to select. Upload replaces the preset image for that card.</span>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
